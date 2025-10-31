@@ -1,0 +1,68 @@
+/* Umumiy sozlamalar */
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header (yuqori qism) */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* Navigatsiya menyusi */
+nav ul {
+    list-style: none;       /* nuqtalar yo‘qolsin */
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+nav ul li {
+    display: inline;        /* yonma-yon joylashadi */
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;  /* ostiga chizilmasin */
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline; /* ustiga olib borilganda chizilsin */
+}
+
+/* Asosiy bo‘lim (main) */
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto; /* markazga joylash */
+}
+
+/* Bo‘limlar orasida joy */
+section {
+    margin-bottom: 30px;
+}
+
+/* Footer (pastki qism) */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+footer a {
+    color: #f1c40f;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
